@@ -1,0 +1,237 @@
+{
+    "data": [
+        {
+            "BMC": "carbide",
+            "GRADE": "Mill Generic",
+            "description": "SPEED TIGER 1/4\" Single Flute End Mill (ZrN Coated)",
+            "expressions": {
+                "tool_bodyLength": "max(tool_shoulderLength, (tool_overallLength - tool_holderGaugeLength -12.5 ))",
+                "tool_description": "'SPEED TIGER 1/4\" Single Flute End Mill (ZrN Coated)'",
+                "tool_fluteLength": "19.05 mm",
+                "tool_overallLength": "50.8 mm",
+                "tool_productId": "'IAP1-4-1T-ZrN'",
+                "tool_productLink": "'https://www.amazon.com/dp/B08TZJTH4C'",
+                "tool_shoulderLength": "19.05 mm",
+                "tool_vendor": "'SPEED TIGER'"
+            },
+            "geometry": {
+                "CSP": false,
+                "DC": 6.35,
+                "HAND": true,
+                "LB": 31.8,
+                "LCF": 19.05,
+                "NOF": 1,
+                "OAL": 50.8,
+                "SFDM": 6.35,
+                "assemblyGaugeLength": 38.3,
+                "shoulder-diameter": 6.35,
+                "shoulder-length": 19.05
+            },
+            "guid": "b4b1cc24-0dc2-4639-92a4-995c1dc6d572",
+            "holder": {
+                "description": "Carvera ToolHolder",
+                "gaugeLength": 6.5,
+                "guid": "",
+                "product-id": "",
+                "product-link": "",
+                "segments": [
+                    {
+                        "height": 6.5,
+                        "lower-diameter": 7.5,
+                        "upper-diameter": 7.5
+                    },
+                    {
+                        "height": 0.5,
+                        "lower-diameter": 9,
+                        "upper-diameter": 10
+                    },
+                    {
+                        "height": 0.01,
+                        "lower-diameter": 16.6,
+                        "upper-diameter": 16.6
+                    }
+                ],
+                "type": "holder",
+                "unit": "millimeters",
+                "vendor": "Makera"
+            },
+            "last_modified": 1791928062559,
+            "post-process": {
+                "break-control": false,
+                "comment": "",
+                "diameter-offset": 1,
+                "length-offset": 1,
+                "live": true,
+                "manual-tool-change": false,
+                "number": 1,
+                "turret": 0
+            },
+            "product-id": "IAP1-4-1T-ZrN",
+            "product-link": "https://www.amazon.com/dp/B08TZJTH4C",
+            "start-values": {
+                "presets": [
+                    {
+                        "description": "",
+                        "f_n": 0.016666642429354107,
+                        "f_z": 0.0416667,
+                        "guid": "6cdff2ad-3aed-4b5f-93bb-b797e1d336c1",
+                        "material": {
+                            "category": "all",
+                            "query": "",
+                            "use-hardness": false
+                        },
+                        "n": 12000.017450890422,
+                        "n_ramp": 12000,
+                        "name": "Aluminum",
+                        "ramp-angle": 1.2,
+                        "stepdown": 0.2,
+                        "tool-coolant": "disabled",
+                        "use-stepdown": true,
+                        "use-stepover": false,
+                        "v_c": 239.38970833333332,
+                        "v_f": 500.001127121016,
+                        "v_f_leadIn": 500,
+                        "v_f_leadOut": 500,
+                        "v_f_plunge": 200,
+                        "v_f_ramp": 333.333,
+                        "v_f_transition": 500
+                    },
+                    {
+                        "description": "",
+                        "f_n": 0.008333321214677053,
+                        "f_z": 0.025,
+                        "guid": "1c85367c-bde0-4877-a9ba-b0a037a701ef",
+                        "material": {
+                            "category": "all",
+                            "query": "",
+                            "use-hardness": false
+                        },
+                        "n": 12000.017450890422,
+                        "n_ramp": 12000,
+                        "name": "Brass",
+                        "ramp-angle": 1.2,
+                        "stepdown": 0.1,
+                        "tool-coolant": "disabled",
+                        "use-stepdown": true,
+                        "use-stepover": false,
+                        "v_c": 239.38970833333332,
+                        "v_f": 300.0004362722606,
+                        "v_f_leadIn": 300,
+                        "v_f_leadOut": 300,
+                        "v_f_plunge": 100,
+                        "v_f_ramp": 333.333,
+                        "v_f_transition": 300
+                    },
+                    {
+                        "description": "",
+                        "f_n": 0.008333321214677053,
+                        "f_z": 0.025,
+                        "guid": "b499a402-835e-404d-91c4-1ca03838610d",
+                        "material": {
+                            "category": "all",
+                            "query": "",
+                            "use-hardness": false
+                        },
+                        "n": 12000.017450890422,
+                        "n_ramp": 12000,
+                        "name": "Copper",
+                        "ramp-angle": 1.2,
+                        "stepdown": 0.1,
+                        "tool-coolant": "disabled",
+                        "use-stepdown": true,
+                        "use-stepover": false,
+                        "v_c": 239.38970833333332,
+                        "v_f": 300.0004362722606,
+                        "v_f_leadIn": 300,
+                        "v_f_leadOut": 300,
+                        "v_f_plunge": 100,
+                        "v_f_ramp": 333.333,
+                        "v_f_transition": 300
+                    },
+                    {
+                        "description": "",
+                        "f_n": 0.02499996364403116,
+                        "f_z": 0.08333329999999999,
+                        "guid": "bdd269c8-358f-4ce5-808c-b87a55c939b8",
+                        "material": {
+                            "category": "all",
+                            "query": "",
+                            "use-hardness": false
+                        },
+                        "n": 12000.017450890422,
+                        "n_ramp": 12000,
+                        "name": "Hardwood",
+                        "ramp-angle": 1.2,
+                        "stepdown": 1,
+                        "tool-coolant": "disabled",
+                        "use-stepdown": true,
+                        "use-stepover": false,
+                        "v_c": 239.38970833333332,
+                        "v_f": 1000.0010542402866,
+                        "v_f_leadIn": 1000,
+                        "v_f_leadOut": 1000,
+                        "v_f_plunge": 300,
+                        "v_f_ramp": 333.333,
+                        "v_f_transition": 1000
+                    },
+                    {
+                        "description": "",
+                        "f_n": 0.02499996364403116,
+                        "f_z": 0.08333329999999999,
+                        "guid": "71055726-1d9e-48d9-8b92-7d933ef115ef",
+                        "material": {
+                            "category": "all",
+                            "query": "",
+                            "use-hardness": false
+                        },
+                        "n": 12000.017450890422,
+                        "n_ramp": 12000,
+                        "name": "Plastic",
+                        "ramp-angle": 1.2,
+                        "stepdown": 1,
+                        "tool-coolant": "disabled",
+                        "use-stepdown": true,
+                        "use-stepover": false,
+                        "v_c": 239.38970833333332,
+                        "v_f": 1000.0010542402866,
+                        "v_f_leadIn": 1000,
+                        "v_f_leadOut": 1000,
+                        "v_f_plunge": 300,
+                        "v_f_ramp": 333.333,
+                        "v_f_transition": 1000
+                    },
+                    {
+                        "description": "",
+                        "f_n": 0.016666642429354107,
+                        "f_z": 0.0416667,
+                        "guid": "782f10f6-bbb9-451f-b6fc-5ac0a34e7035",
+                        "material": {
+                            "category": "all",
+                            "query": "",
+                            "use-hardness": false
+                        },
+                        "n": 12000.017450890422,
+                        "n_ramp": 12000,
+                        "name": "Softwood",
+                        "ramp-angle": 1.2,
+                        "stepdown": 2,
+                        "tool-coolant": "disabled",
+                        "use-stepdown": true,
+                        "use-stepover": false,
+                        "v_c": 239.38970833333332,
+                        "v_f": 500.001127121016,
+                        "v_f_leadIn": 500,
+                        "v_f_leadOut": 500,
+                        "v_f_plunge": 200,
+                        "v_f_ramp": 333.333,
+                        "v_f_transition": 500
+                    }
+                ]
+            },
+            "type": "flat end mill",
+            "unit": "millimeters",
+            "vendor": "SPEED TIGER"
+        }
+    ],
+    "version": 36
+}
