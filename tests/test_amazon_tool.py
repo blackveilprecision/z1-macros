@@ -16,12 +16,14 @@ SCRIPT = ROOT / "amazon-tool" / "amazon-tool.py"
 BODY_LENGTH = "max(tool_shoulderLength, (tool_overallLength - tool_holderGaugeLength -12.5 ))"
 
 
-def listing(title, bullets=(), rows=None):
-    """A product page with the parts amazon-tool reads: title, feature bullets and a spec table."""
+def listing(title, bullets=(), rows=None, rest=""):
+    """A product page with the parts amazon-tool reads: title (and the rest of a long one), feature bullets and a spec
+    table."""
     lis = "".join(f"<li><span class='a-list-item'>{b}</span></li>" for b in bullets)
     trs = "".join(f"<tr><th>{k}</th><td>‎{v}</td></tr>" for k, v in (rows or {}).items())
     return (
         f'<span id="productTitle" class="a-size-large">{title}</span>'
+        f'<div class="a-section dp-title-differentiators"><span class="a-size-base">{rest}</span></div>'
         f'<div id="feature-bullets"><ul>{lis}</ul></div>'
         f'<table class="a-keyvalue prodDetTable">{trs}</table>'
     )
@@ -282,6 +284,20 @@ class AmazonTool(unittest.TestCase):
         self.assertEqual(r.returncode, 0, r.stderr)
         self.assertGeometry(tool, DC=6.35, SFDM=6.35, LCF=25.4, OAL=63.5, NOF=3)
         self.assertIn('size "DLC EXL 1/4-2.5" 2PC" read as diameter-overall length', r.stdout)
+
+    def test_rest_of_a_long_title(self):
+        # Shaped like SHARPRO B0DK8ZTRQY: the lengths are only in the end of the title, and "Engraving" is a use
+        page = listing(
+            "1/4 Ball Nose CNC Router Bits 1/4 Inch Shank",
+            rest='Carbide Ballnose Up Cut Router Bit with Coated, End Mill for Wood, Aluminum, Engraving, 1" CL,'
+            ' 2-1/4" OVL(1PCS)',
+            rows={"Cutting Diameter": "0.25 inches", "Number of Flutes": "2", "Brand Name": "SHARPRO",
+                  "ASIN": "B0DK8ZTRQY"},
+        )
+        r, tool = self.generate(page)
+        self.assertEqual(r.returncode, 0, r.stderr)
+        self.assertEqual(tool["type"], "ball end mill")
+        self.assertGeometry(tool, DC=6.35, SFDM=6.35, LCF=25.4, OAL=57.15, NOF=2)
 
 
 if __name__ == "__main__":

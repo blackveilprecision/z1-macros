@@ -1,0 +1,305 @@
+{
+    "data": [
+        {
+            "BMC": "carbide",
+            "description": "SHARPRO 1/4\" 2 Flute Ball End Mill",
+            "expressions": {
+                "tool_bodyLength": "max(tool_shoulderLength, (tool_overallLength - tool_holderGaugeLength -12.5 ))",
+                "tool_description": "'SHARPRO 1/4\" 2 Flute Ball End Mill'",
+                "tool_fluteLength": "25.4 mm",
+                "tool_overallLength": "57.15 mm",
+                "tool_productId": "'B0DK8ZTRQY'",
+                "tool_productLink": "'https://www.amazon.com/dp/B0DK8ZTRQY'",
+                "tool_shoulderLength": "25.4 mm",
+                "tool_vendor": "'SHARPRO'"
+            },
+            "geometry": {
+                "CSP": false,
+                "DC": 6.35,
+                "HAND": true,
+                "LB": 38.15,
+                "LCF": 25.4,
+                "NOF": 2,
+                "OAL": 57.15,
+                "SFDM": 6.35,
+                "assemblyGaugeLength": 44.65,
+                "shoulder-diameter": 6.35,
+                "shoulder-length": 25.4
+            },
+            "guid": "8bfba0c7-2d65-4a21-9c2a-6ba0bc9ffc98",
+            "holder": {
+                "description": "Carvera ToolHolder",
+                "expressions": {
+                    "tool_holderGaugeLength": "segment_3_height"
+                },
+                "gaugeLength": 6.5,
+                "guid": "dbac4089-97be-40b7-814c-d5ed05d83728",
+                "product-id": "",
+                "product-link": "",
+                "segments": [
+                    {
+                        "height": 6.5,
+                        "lower-diameter": 7.5,
+                        "upper-diameter": 7.5
+                    },
+                    {
+                        "height": 0.5,
+                        "lower-diameter": 9,
+                        "upper-diameter": 10
+                    },
+                    {
+                        "height": 0.01,
+                        "lower-diameter": 16.6,
+                        "upper-diameter": 16.6
+                    }
+                ],
+                "type": "holder",
+                "unit": "millimeters",
+                "vendor": "Makera"
+            },
+            "last_modified": 1793249560029,
+            "post-process": {
+                "break-control": false,
+                "comment": "",
+                "diameter-offset": 1,
+                "length-offset": 1,
+                "live": true,
+                "manual-tool-change": false,
+                "number": 1,
+                "turret": 0
+            },
+            "product-id": "B0DK8ZTRQY",
+            "product-link": "https://www.amazon.com/dp/B0DK8ZTRQY",
+            "start-values": {
+                "presets": [
+                    {
+                        "expressions": {
+                            "tool_coolant": "'disabled'",
+                            "tool_feedCutting": "500 mmpm",
+                            "tool_feedPlunge": "300 mmpm",
+                            "tool_rampAngle": "1.8 degrees",
+                            "tool_spindleSpeed": "12000 rpm",
+                            "tool_stepdown": ".2 mm",
+                            "tool_stepover": "tool_diameter/7",
+                            "use_tool_stepdown": "true",
+                            "use_tool_stepover": "true"
+                        },
+                        "f_n": 0.025,
+                        "f_z": 0.020833333333333332,
+                        "guid": "3647ded5-97f2-4618-9a65-9f3266e93c1b",
+                        "material": {
+                            "category": "all",
+                            "query": "",
+                            "use-hardness": false
+                        },
+                        "n": 12000,
+                        "n_ramp": 12000,
+                        "name": "Aluminum",
+                        "ramp-angle": 1.8,
+                        "stepdown": 0.2,
+                        "stepover": 0.9071428571428571,
+                        "tool-coolant": "disabled",
+                        "use-stepdown": true,
+                        "use-stepover": true,
+                        "v_c": 239.38936020354222,
+                        "v_f": 500,
+                        "v_f_leadIn": 500,
+                        "v_f_leadOut": 500,
+                        "v_f_plunge": 300,
+                        "v_f_ramp": 333.3333333333333,
+                        "v_f_transition": 500
+                    },
+                    {
+                        "expressions": {
+                            "tool_coolant": "'disabled'",
+                            "tool_feedCutting": "500 mmpm",
+                            "tool_feedPlunge": "300 mmpm",
+                            "tool_rampAngle": "1.8 degrees",
+                            "tool_spindleSpeed": "12000 rpm",
+                            "tool_stepdown": ".1 mm",
+                            "tool_stepover": "tool_diameter/7",
+                            "use_tool_stepdown": "true",
+                            "use_tool_stepover": "true"
+                        },
+                        "f_n": 0.025,
+                        "f_z": 0.020833333333333332,
+                        "guid": "a494c653-d14c-4bc6-bff3-147761f2e69c",
+                        "material": {
+                            "category": "all",
+                            "query": "",
+                            "use-hardness": false
+                        },
+                        "n": 12000,
+                        "n_ramp": 12000,
+                        "name": "Brass",
+                        "ramp-angle": 1.8,
+                        "stepdown": 0.1,
+                        "stepover": 0.9071428571428571,
+                        "tool-coolant": "disabled",
+                        "use-stepdown": true,
+                        "use-stepover": true,
+                        "v_c": 239.38936020354222,
+                        "v_f": 500,
+                        "v_f_leadIn": 500,
+                        "v_f_leadOut": 500,
+                        "v_f_plunge": 300,
+                        "v_f_ramp": 333.3333333333333,
+                        "v_f_transition": 500
+                    },
+                    {
+                        "expressions": {
+                            "tool_coolant": "'disabled'",
+                            "tool_feedCutting": "500 mmpm",
+                            "tool_feedPlunge": "300 mmpm",
+                            "tool_rampAngle": "1.8 degrees",
+                            "tool_spindleSpeed": "12000 rpm",
+                            "tool_stepdown": ".1 mm",
+                            "tool_stepover": "tool_diameter/7",
+                            "use_tool_stepdown": "true",
+                            "use_tool_stepover": "true"
+                        },
+                        "f_n": 0.025,
+                        "f_z": 0.020833333333333332,
+                        "guid": "3bf918b0-e908-4ce2-8c09-019f9c80ae0e",
+                        "material": {
+                            "category": "all",
+                            "query": "",
+                            "use-hardness": false
+                        },
+                        "n": 12000,
+                        "n_ramp": 12000,
+                        "name": "Copper",
+                        "ramp-angle": 1.8,
+                        "stepdown": 0.1,
+                        "stepover": 0.9071428571428571,
+                        "tool-coolant": "disabled",
+                        "use-stepdown": true,
+                        "use-stepover": true,
+                        "v_c": 239.38936020354222,
+                        "v_f": 500,
+                        "v_f_leadIn": 500,
+                        "v_f_leadOut": 500,
+                        "v_f_plunge": 300,
+                        "v_f_ramp": 333.3333333333333,
+                        "v_f_transition": 500
+                    },
+                    {
+                        "expressions": {
+                            "tool_coolant": "'disabled'",
+                            "tool_feedCutting": "500 mmpm",
+                            "tool_feedPlunge": "300 mmpm",
+                            "tool_rampAngle": "1.8 degrees",
+                            "tool_spindleSpeed": "12000 rpm",
+                            "tool_stepdown": "1 mm",
+                            "tool_stepover": "tool_diameter/7",
+                            "use_tool_stepdown": "true",
+                            "use_tool_stepover": "true"
+                        },
+                        "f_n": 0.025,
+                        "f_z": 0.020833333333333332,
+                        "guid": "6c1f361f-3d60-4a2a-9771-5967d57c5ba6",
+                        "material": {
+                            "category": "all",
+                            "query": "",
+                            "use-hardness": false
+                        },
+                        "n": 12000,
+                        "n_ramp": 12000,
+                        "name": "Hardwood",
+                        "ramp-angle": 1.8,
+                        "stepdown": 1,
+                        "stepover": 0.9071428571428571,
+                        "tool-coolant": "disabled",
+                        "use-stepdown": true,
+                        "use-stepover": true,
+                        "v_c": 239.38936020354222,
+                        "v_f": 500,
+                        "v_f_leadIn": 500,
+                        "v_f_leadOut": 500,
+                        "v_f_plunge": 300,
+                        "v_f_ramp": 333.3333333333333,
+                        "v_f_transition": 500
+                    },
+                    {
+                        "expressions": {
+                            "tool_coolant": "'disabled'",
+                            "tool_feedCutting": "500 mmpm",
+                            "tool_feedPlunge": "300 mmpm",
+                            "tool_rampAngle": "1.8 degrees",
+                            "tool_spindleSpeed": "12000 rpm",
+                            "tool_stepdown": "1 mm",
+                            "tool_stepover": "tool_diameter/7",
+                            "use_tool_stepdown": "true",
+                            "use_tool_stepover": "true"
+                        },
+                        "f_n": 0.025,
+                        "f_z": 0.020833333333333332,
+                        "guid": "4bcc0de3-7351-473a-846e-842d41be7dd9",
+                        "material": {
+                            "category": "all",
+                            "query": "",
+                            "use-hardness": false
+                        },
+                        "n": 12000,
+                        "n_ramp": 12000,
+                        "name": "Plastic",
+                        "ramp-angle": 1.8,
+                        "stepdown": 1,
+                        "stepover": 0.9071428571428571,
+                        "tool-coolant": "disabled",
+                        "use-stepdown": true,
+                        "use-stepover": true,
+                        "v_c": 239.38936020354222,
+                        "v_f": 500,
+                        "v_f_leadIn": 500,
+                        "v_f_leadOut": 500,
+                        "v_f_plunge": 300,
+                        "v_f_ramp": 333.3333333333333,
+                        "v_f_transition": 500
+                    },
+                    {
+                        "expressions": {
+                            "tool_coolant": "'disabled'",
+                            "tool_feedCutting": "500 mmpm",
+                            "tool_feedPlunge": "300 mmpm",
+                            "tool_rampAngle": "1.8 degrees",
+                            "tool_spindleSpeed": "12000 rpm",
+                            "tool_stepdown": "2 mm",
+                            "tool_stepover": "tool_diameter/7",
+                            "use_tool_stepdown": "true",
+                            "use_tool_stepover": "true"
+                        },
+                        "f_n": 0.025,
+                        "f_z": 0.020833333333333332,
+                        "guid": "f5074e8d-f3ec-42b3-9dac-988207988e3b",
+                        "material": {
+                            "category": "all",
+                            "query": "",
+                            "use-hardness": false
+                        },
+                        "n": 12000,
+                        "n_ramp": 12000,
+                        "name": "Softwood",
+                        "ramp-angle": 1.8,
+                        "stepdown": 2,
+                        "stepover": 0.9071428571428571,
+                        "tool-coolant": "disabled",
+                        "use-stepdown": true,
+                        "use-stepover": true,
+                        "v_c": 239.38936020354222,
+                        "v_f": 500,
+                        "v_f_leadIn": 500,
+                        "v_f_leadOut": 500,
+                        "v_f_plunge": 300,
+                        "v_f_ramp": 333.3333333333333,
+                        "v_f_transition": 500
+                    }
+                ]
+            },
+            "type": "ball end mill",
+            "unit": "millimeters",
+            "vendor": "SHARPRO"
+        }
+    ],
+    "version": 36
+}

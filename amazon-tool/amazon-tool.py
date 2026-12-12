@@ -52,7 +52,7 @@ TYPES = {"flat": "flat end mill", "ball": "ball end mill", "chamfer": "chamfer m
 NOUNS = {"flat": "End Mill", "ball": "Ball End Mill", "chamfer": "Chamfer Mill", "drill": "Drill"}
 UNSUPPORTED = r"corner radius|radius end|bull ?nose|thread(?:ing)? mill|dovetail|t[- ]slot|lollipop|counter ?sink|tapered (?:ball|end)"
 KINDS = [  # (type, words, unless these words): first match in the title or tip type wins, else a flat end mill
-    ("chamfer", r"chamfer|v[- ]?(?:bit|groove|shape|cutter)|engrav", None),
+    ("chamfer", r"chamfer|v[- ]?(?:bit|groove|shape|cutter)|engrav", r"ball[- ]?(?:nose|end)|ballnose"),  # "Ball Nose ... for Engraving"
     ("ball", r"ball[- ]?(?:nose|end)|ballnose", None),
     ("drill", r"\bdrill(?:s|ing)?\b", r"end ?mill|router bit"),
 ]
@@ -85,8 +85,8 @@ LABELS = {
     r"|(?:(?:solid\s*)?(?:carbide|hss|cobalt)\s*)?(?:twist\s*)?drill(?:\s*bits?)?"  # "3mm Drill Bit"
     r"|(?:(?:solid\s*)?(?:carbide|hss|cobalt)\s*)?(?:ball\s*(?:nose|end)\s*)?end\s*mills?",  # "1/8 Carbide End Mill"
     "shank": r"shank(?:\s*(?:dia(?:meter)?|size))?|shaft(?:\s*dia(?:meter)?)?",
-    "flute_length": r"(?:cutting|cut|flute|blade|edge|effective)\s*(?:edge\s*)?length|length\s*of\s*cut|\bLOC\b",
-    "overall_length": r"(?:overall|total|full|whole)\s*length|length\s*overall|\bOAL\b",
+    "flute_length": r"(?:cutting|cut|flute|blade|edge|effective)\s*(?:edge\s*)?length|length\s*of\s*cut|\bLOC\b|\bCL\b",
+    "overall_length": r"(?:overall|total|full|whole)\s*length|length\s*overall|\bOAL\b|\bOVL\b",
     "tip": r"tip(?:\s*(?:dia(?:meter)?|width|size))?|point\s*(?:dia(?:meter)?|width)|bottom\s*width",
 }
 SPEC_ROWS = {
@@ -196,8 +196,11 @@ def read_listing(page):
 
     byline = clean(section("bylineInfo", "</a>"))
     byline = re.sub(r"^(?:Visit the|Brand:)\s*|\s*Store$", "", byline)
+    # Amazon shows the end of a long title after the h1, as "title differentiators"
+    rest = re.search(r'class="[^"]*\bdp-title-differentiators\b[^"]*"[^>]*>(.*?)</div>', page, re.S)
+    title = " | ".join(filter(None, [clean(section("productTitle", "</span>")), clean(rest.group(1)) if rest else ""]))
     return {
-        "title": clean(section("productTitle", "</span>")),
+        "title": title,
         "bullets": [clean(li) for li in re.findall(r"<li\b[^>]*>(.*?)</li>", section("feature-bullets", "</ul>"), re.S)],
         "description": clean(section("productDescription", "</div>")),
         "rows": rows,
